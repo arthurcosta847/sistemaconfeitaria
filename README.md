@@ -1,7 +1,7 @@
 # Sistema de Confeitaria 
 
 Fiz esse sistema para uma confeitaria fictícia chamada "Só Bolo" como parte de uma atividade
-de Programaçã Orientada à Objetos, do meu curso de Análise e Desenvolvimento de Sistemas,
+de Programação Orientada à Objetos, do meu curso de Análise e Desenvolvimento de Sistemas,
 ela consiste em:
 
  - Um menu principal com duas opções de submenu;
